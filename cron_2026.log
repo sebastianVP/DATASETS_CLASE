@@ -1716,3 +1716,32 @@ To github.com:sebastianVP/DATASETS_CLASE.git
 2026-11-30 13:00:10 - ============================================================
 2026-11-30 13:00:10 - ENVIO COMPLETADO CORRECTAMENTE
 2026-11-30 13:00:10 - ============================================================
+2026-12-01 13:00:01 - ============================================================
+2026-12-01 13:00:01 - INICIO DE ENVIO DE REPORTES 2026
+2026-12-01 13:00:02 - ============================================================
+2026-12-01 13:00:02 - Origen: /home/soporte/Documents
+2026-12-01 13:00:02 - Repositorio: /home/soporte/Documents/DATASETS_CLASE
+2026-12-01 13:00:02 - Verificando archivos de origen...
+2026-12-01 13:00:02 - OK: Ambos archivos existen.
+2026-12-01 13:00:02 - Copiando archivos al repositorio...
+2026-12-01 13:00:02 - OK: Archivos copiados correctamente.
+2026-12-01 13:00:02 - OK: Archivos verificados en el repositorio.
+2026-12-01 13:00:02 - Estado actual del repositorio:
+ M REPORTE_AUTOMATIZADO_2026.csv
+ M REPORTE_DIGDT_2026.csv
+ M cron_2026.log
+ M subida.log
+ M subida_2026.log
+2026-12-01 13:00:02 - Agregando archivos al repositorio...
+2026-12-01 13:00:02 - OK: Archivos agregados a Git.
+2026-12-01 13:00:02 - Creando commit...
+[main cfee382] Actualizacion de reportes 2026
+ 2 files changed, 6 insertions(+), 3 deletions(-)
+2026-12-01 13:00:02 - OK: Commit creado correctamente.
+2026-12-01 13:00:02 - Enviando archivos a GitHub...
+To github.com:sebastianVP/DATASETS_CLASE.git
+   d63e3fa..cfee382  main -> main
+2026-12-01 13:00:09 - OK: Archivos enviados correctamente a GitHub.
+2026-12-01 13:00:09 - ============================================================
+2026-12-01 13:00:09 - ENVIO COMPLETADO CORRECTAMENTE
+2026-12-01 13:00:09 - ============================================================
